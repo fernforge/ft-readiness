@@ -1,0 +1,11 @@
+.v/
+.venv/
+dist/
+build/
+*.egg-info/
+__pycache__/
+*.pyc
+.pytest_cache/
+PROGRESS.md
+.cb-claude.log
+.cb/
